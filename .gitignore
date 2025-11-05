@@ -1,0 +1,28 @@
+# IDE and editor
+.idea/
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Build artifacts
+backend/target/
+frontend/build/
+
+# Flutter/Dart tool caches
+frontend/.dart_tool/
+frontend/.flutter-plugins-dependencies
+
+# Local databases and binaries (do not push)
+mongodb/
+mongodb-win.zip
+mongodb-data/
+
+# Logs and temp
+*.log
+frontend/run_log.txt
+
+# Coverage and test outputs
+frontend/coverage/
+backend/.pytest_cache/
